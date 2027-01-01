@@ -1,0 +1,7 @@
+name = "tiny-ai-worker-todo-example"
+main = "src/index.ts"
+compatibility_date = "2023-04-07"
+
+kv_namespaces = [
+  { binding = "MY_TODOS", id = "21c6abf94a1d488c8d03195db55f506e" }
+]
